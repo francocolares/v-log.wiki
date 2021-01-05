@@ -25,3 +25,5 @@ Clase 10: https://www.youtube.com/watch?v=3_vLoTMqnA0
 Clase 11: https://www.youtube.com/watch?v=NTFnGFJY0sI
 
 Clase 12: https://www.youtube.com/watch?v=xZffuGhh_wU
+
+Clase 13: https://youtu.be/NYdbq5SZDd4
